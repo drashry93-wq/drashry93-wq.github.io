@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drashry93-wq.github.io/sitemap.xml
